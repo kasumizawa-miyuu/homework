@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/189-asteroid/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/189-asteroid/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/190-intersection-of-two-arrays/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/190-intersection-of-two-arrays/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/191-is-subsequence/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/191-is-subsequence/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/192-perfect-and-deficient-numbers/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/192-perfect-and-deficient-numbers/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/193-re-order-array/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/193-re-order-array/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

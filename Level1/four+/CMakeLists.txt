@@ -1,0 +1,8 @@
+add_executable(homework_bit bit.c)
+add_executable(homework_behaviors behaviors.c)
+add_executable(homework_matrix-mult matrix-mult.c)
+add_executable(homework_guess guess.c)
+add_executable(homework_sudoku sudoku.c)
+add_executable(homework_mines-1 mines-1.c)
+add_executable(homework_magic-square magic-square.c)
+add_executable(homework_match match.c)

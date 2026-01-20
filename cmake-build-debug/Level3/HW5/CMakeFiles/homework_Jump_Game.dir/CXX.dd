@@ -1,0 +1,3 @@
+ninja_dyndep_version = 1.0
+build Level3/HW5/CMakeFiles/homework_Jump_Game.dir/Jump_Game.cpp.obj: dyndep
+

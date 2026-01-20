@@ -1,0 +1,6 @@
+add_executable(homework_wine wine.c)
+add_executable(homework_brackets brackets.c)
+add_executable(homework_counting counting.c)
+add_executable(homework_buddy buddy.c)
+add_executable(homework_mines-2 mines-2.c)
+add_executable(homework_whac-a-mole whac-a-mole.c)

@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "Level3/HW11/CMakeFiles/homework_Dijkstra.dir/Dijkstra.cpp.o",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

@@ -1,0 +1,5 @@
+add_executable(homework_DynamicArray DynamicArray.cpp)
+add_executable(homework_CircularQueue CircularQueue.cpp)
+add_executable(homework_TwoStackOneQueue TwoStackOneQueue.cpp)
+add_executable(homework_LinkedList LinkedList.cpp)
+add_executable(homework_Train Train.cpp)

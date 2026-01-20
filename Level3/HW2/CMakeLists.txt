@@ -1,0 +1,4 @@
+add_executable(homework_GuessTheNumber GuessTheNumber.cpp)
+add_executable(homework_Inversions Inversions.cpp)
+add_executable(homework_Points Points.cpp)
+add_executable(homework_Strassen Strassen.cpp)

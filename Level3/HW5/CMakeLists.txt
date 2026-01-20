@@ -1,0 +1,2 @@
+add_executable(homework_Jump_Game Jump_Game.cpp)
+add_executable(homework_Candy Candy.cpp)

@@ -1,0 +1,5 @@
+add_executable(homework_pmtdm pmtdm.c)
+add_executable(homework_swap swap.c)
+add_executable(homework_pi-1 pi-1.c)
+add_executable(homework_gravity gravity.c)
+add_executable(homework_time time.c)

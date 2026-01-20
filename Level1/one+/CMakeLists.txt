@@ -1,0 +1,7 @@
+add_executable(homework_ascii ascii.c)
+add_executable(homework_change change.c)
+add_executable(homework_pi-2 pi-2.c)
+add_executable(homework_sensor sensor.c)
+add_executable(homework_julian julian.c)
+add_executable(homework_gas gas.c)
+add_executable(homework_equation equation.c)

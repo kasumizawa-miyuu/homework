@@ -1,0 +1,6 @@
+add_executable(homework_sum sum.c)
+add_executable(homework_next-permutation next-permutation.c)
+add_executable(homework_absolute-prime absolute-prime.c)
+add_executable(homework_converter-2 converter-2.c)
+add_executable(homework_radix radix.c)
+add_executable(homework_pair pair.c)

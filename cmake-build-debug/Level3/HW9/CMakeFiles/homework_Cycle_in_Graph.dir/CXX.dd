@@ -1,0 +1,3 @@
+ninja_dyndep_version = 1.0
+build Level3/HW9/CMakeFiles/homework_Cycle_in_Graph.dir/Cycle_in_Graph.cpp.obj: dyndep
+

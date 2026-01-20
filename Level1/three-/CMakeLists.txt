@@ -1,0 +1,6 @@
+add_executable(homework_gcd gcd.c)
+add_executable(homework_multiplication multiplication.c)
+add_executable(homework_calendar calendar.c)
+add_executable(homework_calculator calculator.c)
+add_executable(homework_decimal decimal.c)
+add_executable(homework_palindrome-2 palindrome-2.c)

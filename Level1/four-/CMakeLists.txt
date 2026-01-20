@@ -1,0 +1,7 @@
+add_executable(homework_life life.c)
+add_executable(homework_formation formation.c)
+add_executable(homework_similarity similarity.c)
+add_executable(homework_equation-2 equation-2.c)
+add_executable(homework_statistics statistics.c)
+add_executable(homework_obstacle obstacle.c)
+add_executable(homework_trace trace.c)

@@ -1,0 +1,6 @@
+add_executable(homework_triangle triangle.c)
+add_executable(homework_single single.c)
+add_executable(homework_factorial-1 factorial-1.c)
+add_executable(homework_converter-1 converter-1.c)
+add_executable(homework_blackhole blackhole.c)
+add_executable(homework_standup standup.c)

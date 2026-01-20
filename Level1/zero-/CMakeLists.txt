@@ -1,0 +1,1 @@
+add_executable(homework_a_+_b_problem a_+_b_problem.c)

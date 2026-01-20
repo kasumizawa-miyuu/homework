@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/2239d0461ddb4aa8a0395a84d5445532/14-taxcalculation/pom.xml" />
+        <option value="$PROJECT_DIR$/2239d0461ddb4aa8a0395a84d5445532/17-currencyexchange/pom.xml" />
+        <option value="$PROJECT_DIR$/2fdc83b455cd4ba490affdb873316b5e/15-primechecker/pom.xml" />
+        <option value="$PROJECT_DIR$/2fdc83b455cd4ba490affdb873316b5e/16-gcdcalculator/pom.xml" />
+        <option value="$PROJECT_DIR$/Lab-01/17-currencyexchange/pom.xml" />
+        <option value="$PROJECT_DIR$/Lab-01/14-taxcalculation/pom.xml" />
+        <option value="$PROJECT_DIR$/Homework-01/16-gcdcalculator/pom.xml" />
+        <option value="$PROJECT_DIR$/Homework-01/15-primechecker/pom.xml" />
+        <option value="$PROJECT_DIR$/Project-01/13-00-repl/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_1_8" default="true" project-jdk-name="1.8" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

@@ -1,0 +1,4 @@
+add_executable(homework_Shortest_Path_Naive_Algorithm Shortest_Path_Naive_Algorithm.cpp)
+add_executable(homework_Cycle_in_Graph Cycle_in_Graph.cpp)
+add_executable(homework_Biparted Biparted.cpp)
+add_executable(homework_Cycle_in_Graph2 Cycle_in_Graph2.cpp)

@@ -1,0 +1,3 @@
+add_executable(homework_Quicksort Quicksort.cpp)
+add_executable(homework_Shellsort Shellsort.cpp)
+add_executable(homework_Sorting_and_Deduplication Sorting_and_Deduplication.cpp)

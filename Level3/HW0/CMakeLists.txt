@@ -1,0 +1,2 @@
+add_executable(homework_Repeater Repeater.cpp)
+add_executable(homework_BetterIO BetterIO.cpp)

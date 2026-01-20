@@ -1,0 +1,2 @@
+add_executable(homework_Minimum_Height_Tree Minimum_Height_Tree.cpp)
+add_executable(homework_Minimum_Spanning_Tree Minimum_Spanning_Tree.cpp)
